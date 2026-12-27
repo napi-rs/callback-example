@@ -42,13 +42,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@emnapi/core@npm:2.0.0-alpha.4":
-  version: 2.0.0-alpha.4
-  resolution: "@emnapi/core@npm:2.0.0-alpha.4"
+"@emnapi/core@npm:2.0.0-rc.2":
+  version: 2.0.0-rc.2
+  resolution: "@emnapi/core@npm:2.0.0-rc.2"
   dependencies:
-    "@emnapi/wasi-threads": "npm:2.0.1"
-    tslib: "npm:^2.4.0"
-  checksum: 10c0/91633cf0dfe5bfc7cbfdb83aca4501be07089d2547ec568d08b7142293c9293c1d809b487fd1734aaf5531774f5e56894d93b3f4f51c5d6dc609f6c70cb363c2
+    "@emnapi/wasi-threads": "npm:2.3.1"
+  checksum: 10c0/acd57bce1d9051e8542ba441a5fe40d3d203f6d505d8ee1c515d29eec50f8e0fb08c8a990aecd5203e9848a9b0a3bd9807f96ce87891bff92464a47073915923
   languageName: node
   linkType: hard
 
@@ -79,12 +78,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@emnapi/runtime@npm:2.0.0-alpha.4":
-  version: 2.0.0-alpha.4
-  resolution: "@emnapi/runtime@npm:2.0.0-alpha.4"
-  dependencies:
-    tslib: "npm:^2.4.0"
-  checksum: 10c0/94276f55a686b56678f15edb6bdd6f960c276a3b712f4e3cf89bc54ab66deef541060297d7110838c876d52c21d0b8931ec60d7ee11a2280734cf3821f2d6490
+"@emnapi/runtime@npm:2.0.0-rc.2":
+  version: 2.0.0-rc.2
+  resolution: "@emnapi/runtime@npm:2.0.0-rc.2"
+  checksum: 10c0/f94f76888e5aceedebc0438a14b3842fe81ac171754f91d9f9566fce6da9227712417970c17c8fc36bfda19c40df4a6bc0bfe1477691530ff765b2993de8d991
   languageName: node
   linkType: hard
 
@@ -115,12 +112,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@emnapi/wasi-threads@npm:2.0.1":
-  version: 2.0.1
-  resolution: "@emnapi/wasi-threads@npm:2.0.1"
-  dependencies:
-    tslib: "npm:^2.4.0"
-  checksum: 10c0/5f7bf4cc4f6a1c31ec2084c9321d054f3b3b6c7e89430bb23fc3487d55e7be40f1ff31b2cb9a51721b444d4e8ac1f065b8749606771f6e4e7ccb32bbb709a303
+"@emnapi/wasi-threads@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@emnapi/wasi-threads@npm:2.3.1"
+  checksum: 10c0/6c26fa02fd401b3d89636ffa3a9864c4d0260dc7cb115c97f70897aad5972b6fe93fd6c14c7103409ab716cb0083fb50a308328efea907e1302f78b77cdd83f2
   languageName: node
   linkType: hard
 
@@ -395,16 +390,16 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@napi-rs/callback-demo@workspace:."
   dependencies:
-    "@emnapi/core": "npm:2.0.0-alpha.4"
-    "@emnapi/runtime": "npm:2.0.0-alpha.4"
+    "@emnapi/core": "npm:2.0.0-rc.2"
+    "@emnapi/runtime": "npm:2.0.0-rc.2"
     "@napi-rs/cli": "npm:^3.8.6"
     "@napi-rs/wasm-runtime": "npm:^1.2.3"
     "@oxc-node/core": "npm:^0.1.0"
     "@taplo/cli": "npm:^0.7.0"
-    "@tybys/wasm-util": "npm:^0.10.3"
+    "@tybys/wasm-util": "npm:^0.11.0"
     ava: "npm:^8.0.1"
     chalk: "npm:^6.0.0"
-    emnapi: "npm:2.0.0-alpha.4"
+    emnapi: "npm:2.0.0-rc.2"
     husky: "npm:^9.1.7"
     lint-staged: "npm:^17.3.0"
     npm-run-all2: "npm:^9.0.3"
@@ -1529,6 +1524,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tybys/wasm-util@npm:^0.11.0":
+  version: 0.11.3
+  resolution: "@tybys/wasm-util@npm:0.11.3"
+  checksum: 10c0/a77bfa7ff37cf1473e985a7a5dbcbeb589eff26fa8fa2b51b171831b392016858ea8091e147d65f3e0c18f187a287648abbf1a1ad375fbc05c169c24f62ea9d7
+  languageName: node
+  linkType: hard
+
 "@types/estree@npm:^1.0.0":
   version: 1.0.8
   resolution: "@types/estree@npm:1.0.8"
@@ -2161,15 +2163,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"emnapi@npm:2.0.0-alpha.4":
-  version: 2.0.0-alpha.4
-  resolution: "emnapi@npm:2.0.0-alpha.4"
+"emnapi@npm:2.0.0-rc.2":
+  version: 2.0.0-rc.2
+  resolution: "emnapi@npm:2.0.0-rc.2"
   peerDependencies:
     node-addon-api: ">= 6.1.0"
   peerDependenciesMeta:
     node-addon-api:
       optional: true
-  checksum: 10c0/99b5ef360c2a041fc7f43e420f1587667f8ec0adf6325e95f4167991b8db45dca61add239af7eaf5c0282664c70beadf8dd9d33c12b087f40a6ee05ca592b342
+  checksum: 10c0/9f646524c6d3a4daa1b9d7ff0faa9f6f0a4f83db95e46a1fa0a236ad6300d245d5f6103f3b76444b07fbc018624c2282d38ec45cefb7dc3b67160b312eb4f055
   languageName: node
   linkType: hard
 
